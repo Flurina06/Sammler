@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bälle Sammler</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <meta name="theme-color" content="#2196f3">
+</head>
+<body>
+
+    <h1>🎮 Bälle Sammler</h1>
+
+    <div id="info">
+        <p>Punkte: <span id="score">0</span></p>
+    </div>
+
+    <div id="gameArea">
+        <div id="player"></div>
+        <div id="ball"></div>
+    </div>
+
+    <p class="hinweis">
+        Bewege den blauen Spieler mit dem Finger oder der Maus und sammle die roten Bälle ein.
+    </p>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
